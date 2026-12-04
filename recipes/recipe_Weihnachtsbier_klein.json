@@ -1,0 +1,114 @@
+    {
+    "name": "Weihnachtsbier",
+    "comment": "http://meinsudhaus.de/bier-rezepte/obergaerige-biere/weihnachtsbier",
+    "steps": [
+        {
+            "id": 1,
+            "step": "Mit 12l einmaischen",
+            "temperature": 45,
+            "heating": "one_time",
+            "stirring": "full",
+            "duration": "wait",
+            "alarm": [
+                { "time": 0, "text": "Einmaischen starten!" }
+            ]
+        },
+        {
+            "id": 2,
+            "step": "Eiweißrast",
+            "temperature": 55,
+            "heating": "control",
+            "stirring": "full",
+            "duration": 15,
+            "hysteresis": 0.5
+        },
+        {
+            "id": 3,
+            "step": "Maltoserast",
+            "temperature": 63,
+            "heating": "control",
+            "stirring": "full",
+            "duration": 30,
+            "hysteresis": 0.5
+        },
+        {
+            "id": 4,
+            "step": "Verzuckerung",
+            "temperature": 72,
+            "heating": "control",
+            "stirring": "full",
+            "duration": 25,
+            "hysteresis": 0.5
+        },
+        {
+            "id": 5,
+            "step": "Jod Prüfung",
+            "temperature": 72,
+            "heating": "control",
+            "stirring": "full",
+            "duration": "wait",
+            "hysteresis": 0.5,
+            "alarm": [
+                { "time": 0, "text": "Jodprüfung vornehmen!" }
+            ]
+        },
+        {
+            "id": 6,
+            "step": "Abmaischen nach 10 min",
+            "temperature": 78,
+            "heating": "control",
+            "stirring": "full",
+            "duration": "wait",
+            "hysteresis": 0.5,
+            "alarm": [
+                { "time": 10, "text": "Abmaischen starten!" }
+            ]
+        },
+        {
+            "id": 7,
+            "step": "Läuterruhe",
+            "temperature": 1,
+            "heating": "off",
+            "stirring": "off",
+            "duration": 20,
+            "alarm": [
+                { "time": 20, "text": "Die Läuterung kann beginnen!" }
+            ]
+        },
+        {
+            "id": 8,
+            "step": "Mit 6l Nachguss läutern",
+            "temperature": 1,
+            "heating": "off",
+            "stirring": "off",
+            "duration": "wait"
+        },
+        {
+            "id": 9,
+            "step": "Kochen und Hopfengaben",
+            "temperature": 97,
+            "heating": "full",
+            "stirring": "off",
+            "duration": 75,
+            "hysteresis": 0.1,
+            "alarm": [
+                { "time": 10, "text": "Hopfengabe 1: Bitte 8g Perle dazu geben!" },
+                { "time": 65, "text": "Bitte Kühlschlange in den Sud zum Mitkochen geben." },
+                { "time": 70, "text": "Hopfengabe 1: Bitte 6g Mittelfrüh dazu geben!" }
+            ]
+        },
+        {
+            "id": 10,
+            "step": "Kühlung",
+            "temperature": 28,
+            "heating": "off",
+            "stirring": "off",
+            "cooling": "one_time",
+            "duration": 1,
+            "hysteresis": 0.1,
+            "alarm": [
+              { "time": 0, "text": "Kühlung beendet. Abseihen kann beginnen!" }
+            ]
+        }
+    ]
+}
